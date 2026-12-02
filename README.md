@@ -82,4 +82,4 @@ scripts           leak audit and utility evaluation
 docs              architecture and threat model, demo script, pitch outline, plan
 ```
 
-More detail: [architecture and threat model](docs/ARCHITECTURE.md), [demo script](docs/DEMO_SCRIPT.md), [pitch outline](docs/PITCH_OUTLINE.md), [project plan](docs/PLAN.md).
+More detail: [architecture and threat model](docs/ARCHITECTURE.md)
