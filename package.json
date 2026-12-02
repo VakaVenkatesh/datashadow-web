@@ -1,0 +1,32 @@
+{
+  "name": "datashadow-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DataShadow Web: zero-trust personal data architecture. Sensitive data is classified and computed on locally; the server only ever receives a minimal derived 'shadow'.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c blue,magenta \"npm run dev -w @datashadow/server\" \"npm run dev -w @datashadow/web\"",
+    "build": "npm run build -w @datashadow/web",
+    "start": "npm run start -w @datashadow/server",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "audit:leaks": "tsx scripts/leak-audit.ts",
+    "eval:utility": "tsx scripts/eval-utility.ts",
+    "verify": "npm run typecheck && npm test && npm run audit:leaks && npm run eval:utility && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "concurrently": "^9.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
