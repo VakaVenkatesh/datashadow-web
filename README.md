@@ -1,6 +1,6 @@
 # DataShadow Web
 
-**SNH 26, Track 2 (Web Development), challenge SNH-WD-03: DataShadow Web, a zero-trust personal data architecture.**
+**SNH 26, Track - Web Development, challenge SNH-WD-03: DataShadow Web, a zero-trust personal data architecture.**
 
 A loan-eligibility app in which raw personal data never reaches the server. The browser classifies every field, verifies IDs locally, converts exact values into coarse bands, audits the outgoing request, and sends only a small derived representation, the *shadow*. The server scores the shadow and returns a decision. If the network is restricted or offline, the identical scorecard runs on the device instead.
 
